@@ -1,0 +1,1 @@
+{"description":"make.fun entry: The One-Sentence Dev Horror Story — one original horror story for developers in a single sentence","engines":{"node":">=22"},"license":"MIT","main":"main.ts","name":"u-pad1221-the-one-sentence-dev-horror-story-767a61c9-entry","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
